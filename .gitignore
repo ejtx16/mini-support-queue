@@ -1,4 +1,8 @@
 .cursor 
+!.cursor/
+!.cursor/skills/
+!.cursor/skills/cloud-agent-starter/
+!.cursor/skills/cloud-agent-starter/SKILL.md
 .vscode
 /documents/*
 /AGENTS.md

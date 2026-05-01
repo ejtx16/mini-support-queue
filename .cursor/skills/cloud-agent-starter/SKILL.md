@@ -50,12 +50,12 @@ Use this when changing form, list, filtering, ticket card actions, or loading/er
 Use this when changing reducer/actions/sorting or "Assign Next" behavior.
 
 **Run targeted tests**
-- `npm test -- ticketOrdering`
+- `npm test -- --run ticketOrdering`
 
 **Concrete workflow**
 1. Run tests before edits (baseline).
 2. Implement hook/reducer change.
-3. Re-run `npm test -- ticketOrdering`.
+3. Re-run `npm test -- --run ticketOrdering`.
 4. Sanity-check in UI by creating mixed VIP/Regular tickets and clicking **Assign Next**.
 
 **What success looks like**
@@ -89,14 +89,14 @@ Use for any branch before opening/updating PR.
 
 **Run**
 - `npm run lint`
-- `npm test -- ticketOrdering`
+- `npm test -- --run ticketOrdering`
 - `npm run build`
 
 If one command is too slow for quick iteration, keep targeted checks during development and run all three before final handoff.
 
 ## 3) Common Cloud-agent execution patterns
 
-- Prefer targeted tests over full suites while iterating (`npm test -- ticketOrdering`).
+- Prefer targeted tests over full suites while iterating (`npm test -- --run ticketOrdering`).
 - Keep one dev server terminal/session alive and run tests in another.
 - For UI changes, record a short demo video after the app is already on the relevant page.
 - Never commit temporary mock edits used only to force failure paths.

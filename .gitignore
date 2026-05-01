@@ -1,4 +1,7 @@
-.cursor 
+.cursor/*
+!.cursor/skills/
+.cursor/skills/*
+!.cursor/skills/*.md
 .vscode
 /documents/*
 /AGENTS.md

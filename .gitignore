@@ -1,7 +1,11 @@
-.cursor 
+.cursor/*
+!.cursor/skills/
+.cursor/skills/*
+!.cursor/skills/*.md
 .vscode
 /documents/*
 /AGENTS.md
 /node_modules/*
 /dist/*
 /build/*
+*.tsbuildinfo
